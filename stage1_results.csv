@@ -1,0 +1,11 @@
+Metric,Value
+Accuracy,99.25
+Precision,99.67
+Recall,99.33
+F1 Score,99.5
+AUC,0.999
+TP,1192.0
+TN,396.0
+FP,4.0
+FN,8.0
+Best Threshold,0.1
